@@ -15,7 +15,7 @@
     align-items: center;
     justify-content: center;
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    padding: 24px 16px;
+    padding: 12px 16px;
   }
 
   .card {
@@ -24,7 +24,7 @@
     -webkit-backdrop-filter: blur(20px);
     border: 1px solid rgba(255,255,255,0.3);
     border-radius: 28px;
-    padding: 40px 32px 36px;
+    padding: 20px 20px 16px;
     max-width: 380px;
     width: 100%;
     text-align: center;
@@ -32,64 +32,64 @@
   }
 
   .avatar {
-    width: 76px;
-    height: 76px;
+    width: 52px;
+    height: 52px;
     border-radius: 50%;
     background: rgba(255,255,255,0.25);
     border: 2.5px solid rgba(255,255,255,0.6);
-    margin: 0 auto 18px;
+    margin: 0 auto 8px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 30px;
+    font-size: 20px;
     color: white;
     font-weight: 600;
     letter-spacing: -1px;
   }
 
   .name {
-    font-size: 26px;
+    font-size: 22px;
     font-weight: 700;
     color: #fff;
     letter-spacing: -0.3px;
-    margin-bottom: 6px;
+    margin-bottom: 2px;
   }
 
   .title {
-    font-size: 13px;
+    font-size: 12px;
     color: rgba(255,255,255,0.85);
     font-weight: 500;
     letter-spacing: 0.5px;
     text-transform: uppercase;
-    margin-bottom: 4px;
+    margin-bottom: 2px;
   }
 
   .subtitle {
     font-size: 12px;
     color: rgba(255,255,255,0.7);
-    margin-bottom: 28px;
+    margin-bottom: 12px;
     font-style: italic;
   }
 
   .divider {
     height: 1px;
     background: rgba(255,255,255,0.2);
-    margin: 0 0 24px;
+    margin: 0 0 12px;
   }
 
   .contacts {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    margin-bottom: 28px;
+    gap: 6px;
+    margin-bottom: 14px;
     text-align: left;
   }
 
   .contact-item {
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding: 10px 14px;
+    gap: 12px;
+    padding: 5px 12px;
     background: rgba(255,255,255,0.12);
     border-radius: 14px;
     text-decoration: none;
@@ -101,14 +101,14 @@
   }
 
   .contact-icon {
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
     background: rgba(255,255,255,0.2);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 18px;
+    font-size: 15px;
     flex-shrink: 0;
   }
 
@@ -121,19 +121,21 @@
     color: rgba(255,255,255,0.65);
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    margin-bottom: 1px;
+    margin-bottom: 0;
+    line-height: 1.2;
   }
 
   .contact-value {
     font-size: 14px;
     color: #fff;
     font-weight: 500;
+    line-height: 1.25;
   }
 
   .btn-save {
     display: block;
     width: 100%;
-    padding: 16px;
+    padding: 12px;
     background: #fff;
     color: #F96167;
     border: none;
@@ -143,7 +145,7 @@
     cursor: pointer;
     text-decoration: none;
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 8px;
     transition: transform 0.15s, box-shadow 0.15s;
     box-shadow: 0 4px 20px rgba(0,0,0,0.15);
     letter-spacing: -0.2px;
@@ -161,7 +163,7 @@
   .save-hint {
     font-size: 12px;
     color: rgba(255,255,255,0.75);
-    margin: -10px 0 16px;
+    margin: 0 0 4px;
   }
 
   .small-link {
@@ -169,7 +171,7 @@
     font-size: 12px;
     color: rgba(255,255,255,0.65);
     text-decoration: underline;
-    margin: -8px 0 20px;
+    margin: 0 0 10px;
   }
 
   .overlay-guide {
@@ -232,13 +234,13 @@
   }
 
   .qr-section {
-    margin-top: 4px;
+    margin-top: 0;
   }
 
   .qr-label {
     font-size: 11px;
     color: rgba(255,255,255,0.6);
-    margin-bottom: 12px;
+    margin-bottom: 6px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
   }
@@ -250,14 +252,32 @@
 
   #qrcode canvas, #qrcode img {
     border-radius: 12px;
-    padding: 10px;
+    padding: 8px;
     background: white;
   }
 
   .footer-text {
     font-size: 10px;
     color: rgba(255,255,255,0.45);
-    margin-top: 16px;
+    margin-top: 8px;
+  }
+
+  @media (max-height: 720px) {
+    body { padding: 6px 12px; }
+    .card { padding: 12px 16px 10px; }
+    .avatar { width: 40px; height: 40px; font-size: 16px; margin-bottom: 4px; }
+    .name { font-size: 20px; }
+    .subtitle { margin-bottom: 8px; }
+    .divider { margin-bottom: 8px; }
+    .contacts { gap: 4px; margin-bottom: 10px; }
+    .contact-item { padding: 3px 10px; }
+    .contact-icon { width: 26px; height: 26px; font-size: 13px; }
+    .contact-label { font-size: 9px; }
+    .contact-value { font-size: 13px; }
+    .btn-save { padding: 10px; font-size: 15px; margin-bottom: 6px; }
+    .save-hint, .small-link { font-size: 11px; margin-bottom: 4px; }
+    .qr-label { margin-bottom: 4px; font-size: 10px; }
+    .footer-text { margin-top: 4px; }
   }
 </style>
 </head>
@@ -313,11 +333,11 @@
       </div>
     </a>
 
-    <a class="contact-item" href="https://docs.google.com/presentation/d/1zkWXFTNrja5AOzEZtIJYae9QeSrLgDxc/edit" target="_blank">
-      <div class="contact-icon">📊</div>
+    <a class="contact-item" href="https://execpartners.io/" target="_blank">
+      <div class="contact-icon">🌐</div>
       <div class="contact-info">
-        <div class="contact-label">Presentation</div>
-        <div class="contact-value">Executive Partners Deck</div>
+        <div class="contact-label">Website</div>
+        <div class="contact-value">execpartners.io</div>
       </div>
     </a>
 
